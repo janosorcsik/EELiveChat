@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Wookiee Repellent spray - Live Chat" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+    <title>@ViewBag.Title - Wookiee Repellent spray</title>
+    @Styles.Render("~/Content/css")
+</head>
+<body>
+<header class="text-center">
+    <h1>Wookiee Repellent spray</h1>
+    <h3>Live Chat</h3>
+</header>
+<section class="container mt-3 mb-3">
+    @RenderBody()
+</section>
+<footer class="text-center">
+    <p>Copyright &copy; @DateTime.Now.Year.ToString() Exotic Eradicators Inc.</p>
+</footer>
+@Scripts.Render("~/bundles/jquery")
+@Scripts.Render("~/bundles/bootstrap")
+@RenderSection("scripts", false)
+</body>
+</html>

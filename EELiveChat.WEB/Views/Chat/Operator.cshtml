@@ -1,0 +1,28 @@
+﻿@{
+    ViewBag.Title = "Operator chat";
+}
+
+@section scripts {
+    @Scripts.Render("~/bundles/signalR")
+    <script src="~/signalr/hubs"></script>
+}
+
+<div class="messaging">
+    <div class="inbox_msg">
+        <div class="inbox_people">
+            <div class="heading text-center">
+                <h4>Recent</h4>
+            </div>
+            <div id="recentList" class="inbox_chat"></div>
+        </div>
+        <div class="mesgs operator">
+            <div id="messageList" class="msg_history"></div>
+            <div class="type_msg">
+                <div class="input_msg_write">
+                    <input id="message" type="text" placeholder="Type your message here..." aria-label="Type your message here...">
+                    <button id="sendMessage" class="msg_send_btn" type="button" aria-label="Send"><i class="fa fa-paper-plane-o" aria-hidden="true"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

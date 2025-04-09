@@ -1,0 +1,16 @@
+﻿@model List<EELiveChat.CodeFirstDB.Message>
+
+@foreach (var item in Model)
+{
+    <div class="chat_list">
+        <div class="chat_people">
+            @Html.Hidden("customerId", item.CustomerIdentifier, new { id = ""})
+            <div class="chat_img"><img src="~/Content/Images/chewbacca.png" alt="wookiee"/>
+            </div>
+            <div class="chat_ib">
+                <span class="chat_date">@item.SentDate.ToString("h:mm tt")</span>
+                <p>@item.Text</p>
+            </div>
+        </div>
+    </div>
+}

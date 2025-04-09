@@ -1,0 +1,11 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+
+<div class="text-center">
+    <h2>Are you a customer?</h2>
+    <div class="btn-group">
+        <a class="btn btn-primary btn-lg" role="button" href="@Url.Action("Customer", "Chat")" aria-label="Yes">Yes</a>
+        <a class="btn btn-secondary btn-lg" role="button" href="@Url.Action("Operator", "Chat")" aria-label="No">No</a>
+    </div>
+</div>
